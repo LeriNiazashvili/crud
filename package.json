@@ -1,0 +1,16 @@
+{
+  "name": "express-crud",
+  "version": "1.0.0",
+  "description": "Express.js CRUD API სამი რესურსით (მონაცემები მეხსიერებაში)",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["express", "crud", "api"],
+  "author": "LeriNiazashvili",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
